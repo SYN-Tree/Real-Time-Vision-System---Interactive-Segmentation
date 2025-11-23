@@ -1,0 +1,14 @@
+streamlit
+streamlit-drawable-canvas
+opencv-python
+opencv-contrib-python
+numpy
+torch
+torchvision
+timm
+ultralytics
+Pillow
+psutil
+pytest
+requests
+segment-anything
